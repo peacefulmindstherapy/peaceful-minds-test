@@ -77,3 +77,14 @@ main .tint .split > .portrait {
 .recognition-panel .recognition-line{font-family:Georgia,serif;font-size:clamp(22px,2.1vw,28px);line-height:1.5;color:#594650;margin:0 0 20px;max-width:none}
 .recognition-panel .recognition-line:last-child{margin-bottom:0}
 @media(max-width:900px){.recognition-section{grid-template-columns:minmax(0,1fr);gap:28px}.recognition-panel{width:100%}}
+
+/* Recognition: aspirational insert on the left, reading copy on the right. */
+@media(min-width:901px){
+  .recognition-section{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-items:center}
+  .recognition-section .recognition-panel{grid-column:1;grid-row:1}
+  .recognition-section .recognition-copy{grid-column:2;grid-row:1}
+}
+@media(max-width:900px){
+  .recognition-section .recognition-copy{grid-column:1;grid-row:1}
+  .recognition-section .recognition-panel{grid-column:1;grid-row:2}
+}
