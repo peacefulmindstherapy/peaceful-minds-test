@@ -57,3 +57,13 @@ footer{font-size:15px}
 @media(max-width:1100px) and (min-width:901px){.nav{gap:16px;padding-inline:3%}.brand-logo{width:155px}nav{gap:12px;font-size:14px}nav .btn{padding:11px 14px;font-size:14px}}
 @media(max-width:900px){.wrap{padding-block:48px}.hero>div:first-child{padding-block:40px}.hero h1{font-size:clamp(38px,6.5vw,54px)}.subhero h1{font-size:clamp(36px,6vw,48px)}nav{font-size:15px}.hero .visual{min-height:320px}.cards{gap:20px}}
 @media(max-width:480px){.wrap{padding-block:38px}.hero h1{font-size:38px}.subhero h1{font-size:36px}.hero>div:first-child{padding-block:34px}.hero .visual{min-height:240px}.actions{gap:10px}.actions .btn{max-width:100%;white-space:normal}.stage-card{padding:22px}.service .body{padding:20px}.pillars{gap:12px}.pillar h3{font-size:21px}}
+
+/* Match the homepage philosophy portrait to the About Me portrait's responsive dimensions. */
+main .tint .split > .portrait {
+  width: min(100%, 460px, calc(min(311.6px, 38vw) - 3.8vw));
+}
+@media(max-width:900px){
+  main .tint .split > .portrait {
+    width: min(100%, 460px, calc(min(615px, 75vw) - 9vw));
+  }
+}
