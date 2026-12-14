@@ -2,3 +2,13 @@
 /* Original uploaded logo and expanded final copy */
 header .brand{flex-shrink:0;flex-direction:column;gap:2px;align-items:center}.brand-logo{display:block;width:190px;height:auto;mix-blend-mode:multiply}.brand-subtitle{font:9px Arial;letter-spacing:.18em;text-transform:uppercase}.nav{padding-top:8px;padding-bottom:8px}.hero h1{font-size:clamp(44px,5.5vw,76px)}.hero p{margin:12px 0}.hero .visual{min-height:100%}.testimonial-grid,.method-pillars{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}.testimonial-grid .quote{margin:0;font-size:19px;line-height:1.65;text-align:left}.quote p{margin:0 0 14px}.stage-card{background:#fffaf5;border:1px solid #e0d1ca;border-radius:5px;padding:clamp(22px,4vw,40px)}.stage-card li{margin:8px 0}.stage-card h2{font-size:clamp(30px,4vw,45px)}.investment-price{font:64px Georgia;color:#765d6b;margin:20px 0}.story-photo{float:right;width:38%;margin:0 0 25px 35px}.story-photo .portrait{width:100%}.narrow:after{content:"";display:block;clear:both}.subhero p+p{margin-top:16px}.narrow + .narrow{padding-top:15px}.center blockquote{margin:0}#services{scroll-margin-top:150px}@media(max-width:900px){.brand-logo{width:150px}.hero .visual{min-height:320px}.testimonial-grid,.method-pillars{grid-template-columns:1fr}.story-photo{float:none;width:75%;margin:0 auto 30px}.hero>div{padding:40px 6%}.nav{gap:10px}}
 
+
+/* V1.4 — consistent left-aligned editorial content across all pages. */
+main, main .center, main .subhero, main .quote, main .strip, main .hero>div:first-child {text-align:left;}
+main .center p, main .subhero p {margin-left:0;margin-right:0;}
+main .subhero {padding-inline:max(5%, calc((100% - 1200px)/2 + 60px));}
+main .actions {justify-content:flex-start;}
+main .discovery-flow .note, main .discovery-flow .calendar {text-align:left;}
+/* Preserve centred button labels, logo and image positioning. */
+main .btn, main .discovery-flow button, main .discovery-flow .primary {text-align:center;}
+@media(max-width:900px){main .subhero{padding-inline:6%;}}
