@@ -67,3 +67,13 @@ main .tint .split > .portrait {
     width: min(100%, 460px, calc(min(615px, 75vw) - 9vw));
   }
 }
+
+/* Homepage: recognition and aspirational counterpoint. */
+.recognition-section{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,64px);align-items:center}
+.recognition-copy h2{margin-bottom:24px}
+.recognition-copy p{margin:0 0 14px}
+.recognition-panel{background:#eadde0;border:1px solid #e0d1ca;border-radius:5px;padding:clamp(28px,4vw,48px);text-align:center}
+.recognition-panel h3.eyebrow{font-family:Arial,sans-serif;font-size:12px;font-weight:bold;letter-spacing:.17em;line-height:1.5;text-transform:uppercase;margin:0 0 24px}
+.recognition-panel .recognition-line{font-family:Georgia,serif;font-size:clamp(22px,2.1vw,28px);line-height:1.5;color:#594650;margin:0 0 20px;max-width:none}
+.recognition-panel .recognition-line:last-child{margin-bottom:0}
+@media(max-width:900px){.recognition-section{grid-template-columns:minmax(0,1fr);gap:28px}.recognition-panel{width:100%}}
