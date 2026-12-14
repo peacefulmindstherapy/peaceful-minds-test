@@ -12,3 +12,48 @@ main .discovery-flow .note, main .discovery-flow .calendar {text-align:left;}
 /* Preserve centred button labels, logo and image positioning. */
 main .btn, main .discovery-flow button, main .discovery-flow .primary {text-align:center;}
 @media(max-width:900px){main .subhero{padding-inline:6%;}}
+
+/* V1.5 — typography and spacing preview; existing colours and copy retained. */
+body{font-size:17px;line-height:1.7}
+h1,h2,h3{overflow-wrap:break-word}
+h1,.hero h1{font-size:clamp(38px,4.7vw,64px);line-height:1.12;letter-spacing:-.035em;margin:0 0 24px}
+.subhero h1{font-size:clamp(36px,4.5vw,56px)}
+h2,.stage-card h2{font-size:clamp(30px,3.4vw,42px);line-height:1.2;letter-spacing:-.02em;margin:0 0 22px}
+h3{font-size:clamp(24px,2.2vw,28px);line-height:1.25;margin:0 0 12px}
+main p{margin:0 0 16px;max-width:68ch}
+main p:last-child{margin-bottom:0}
+.hero p{margin:0 0 16px}
+.hero h1+p{font-size:clamp(18px,1.5vw,21px);line-height:1.6}
+.hero>div:first-child{padding-block:clamp(40px,5vw,64px)}
+.wrap{padding-block:clamp(48px,5.5vw,72px)}
+.subhero{padding-block:clamp(40px,5vw,64px)}
+.subhero p{font-size:18px}
+nav{font-size:15px;gap:clamp(12px,1.5vw,20px)}
+nav a{line-height:1.4}
+.btn,.link{font-size:15px}
+.btn{padding:13px 20px}
+.eyebrow{font-size:12px;letter-spacing:.17em;margin-bottom:12px}
+.brand-subtitle{font-size:10px}
+.strip{font-size:12px;line-height:1.6}
+.cards{gap:24px;align-items:stretch}
+.service{display:flex;flex-direction:column;min-width:0}
+.service .body{display:flex;flex-direction:column;flex:1;padding:24px;align-items:flex-start}
+.service h3{font-size:clamp(24px,2vw,27px)}
+.service .body p{margin-bottom:20px}
+.service .body .link{margin-top:auto}
+.pillars{gap:18px;margin:32px 0}
+.pillar h3{font-size:clamp(21px,1.9vw,26px)}
+.num{font-size:34px;margin-bottom:8px}
+.quote{font-size:clamp(22px,2.2vw,26px);line-height:1.5;padding:clamp(22px,3vw,32px)}
+.testimonial-grid .quote{font:17px/1.7 Arial,sans-serif}
+.quote small{font-size:14px;font-weight:bold}
+.testimonial-grid{margin-top:24px}
+.stage-card h2{font-size:clamp(28px,3vw,38px)}
+.stage-card h3{font-size:24px}
+.investment-price{font-size:clamp(42px,5vw,56px)}
+summary{font-size:18px;line-height:1.5}
+details p{margin-top:12px}
+footer{font-size:15px}
+@media(max-width:1100px) and (min-width:901px){.nav{gap:16px;padding-inline:3%}.brand-logo{width:155px}nav{gap:12px;font-size:14px}nav .btn{padding:11px 14px;font-size:14px}}
+@media(max-width:900px){.wrap{padding-block:48px}.hero>div:first-child{padding-block:40px}.hero h1{font-size:clamp(38px,6.5vw,54px)}.subhero h1{font-size:clamp(36px,6vw,48px)}nav{font-size:15px}.hero .visual{min-height:320px}.cards{gap:20px}}
+@media(max-width:480px){.wrap{padding-block:38px}.hero h1{font-size:38px}.subhero h1{font-size:36px}.hero>div:first-child{padding-block:34px}.hero .visual{min-height:240px}.actions{gap:10px}.actions .btn{max-width:100%;white-space:normal}.stage-card{padding:22px}.service .body{padding:20px}.pillars{gap:12px}.pillar h3{font-size:21px}}
