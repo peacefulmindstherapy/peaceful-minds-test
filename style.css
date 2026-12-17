@@ -95,3 +95,5 @@ main .tint .split > .portrait {
 .four-pillar-cards .stage-card{background:#e2d0dc}.service,.testimonial-grid .quote{border-radius:22px}.testimonial-grid .quote{background:#eadde0}
 .interest-form{display:grid;gap:10px;margin-top:24px;background:#fffaf5;border:1px solid #d7c5c9;border-radius:22px;padding:clamp(20px,4vw,32px)}.interest-form input:not([type=hidden]){width:100%;font:inherit;color:inherit;background:#fff;border:1px solid #927985;border-radius:8px;padding:10px}.interest-form .btn{justify-self:start;border:0;cursor:pointer}.interest-form .interest-note{font-size:14px;margin:8px 0}
 @media(max-width:480px){.pillars .pillar{padding:14px 10px}.pillars .pillar h3{font-size:19px}}
+
+@media(min-width:901px) and (max-width:1150px){header .nav{gap:12px;padding-inline:3%}header nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}header nav a{white-space:nowrap}}
