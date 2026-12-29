@@ -97,3 +97,10 @@ main .tint .split > .portrait {
 @media(max-width:480px){.pillars .pillar{padding:14px 10px}.pillars .pillar h3{font-size:19px}}
 
 @media(min-width:901px) and (max-width:1150px){header .nav{gap:12px;padding-inline:3%}header nav{gap:12px;flex-wrap:wrap;justify-content:flex-end}header nav a{white-space:nowrap}}
+
+/* Warm Serenity: consistent soft corners for discrete controls and cards. */
+:root{--warm-card-radius:22px;--warm-button-radius:16px}
+.btn,header .menu{border-radius:var(--warm-button-radius)}
+.stage-card,.recognition-panel,.quote,.service,.pillars .pillar,.interest-form{border-radius:var(--warm-card-radius)}
+.interest-form input:not([type=hidden]){border-radius:16px}
+/* Full-width sections, dividers and portrait treatments remain unchanged. */
